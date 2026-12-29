@@ -7,8 +7,8 @@ nav: true
 nav_order: 2
 ---
 
-<!-- **Experience** -->
-* **Machine Learning Engineer** | [**CARIAD SE (A Volkswagen Group Company)**](https://cariad.technology/de/en.html) | **Berlin, Germany** | **Oct 2026 – Present**
+**Work Experience**
+* **Machine Learning Engineer** \| [**CARIAD SE (A Volkswagen Group Company)**](https://cariad.technology/de/en.html) \| **Berlin, Germany** \| **Oct 2026 – Present**
   * Working on occupancy perception for automated driving in the Occupancy team
   * Migrated KPI aggregation for occupancy model evaluation from a legacy partner codebase to a standalone CARIAD stack, keeping results consistent with the legacy pipeline
   * Onboarded onto large-scale production perception codebases covering training, evaluation and data pipelines
